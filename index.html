@@ -1,0 +1,1944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFA IAS ACADEMY - General Knowledge [Code-25ALFAGK001E QUIZ]</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <style>
+        /* Global Anti-Copy & Text Selection Prevention */
+        * {
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            user-select: none !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9;
+            color: #0f172a;
+        }
+
+        /* Hide content during print attempts */
+        @media print {
+            body {
+                display: none !important;
+            }
+        }
+
+        /* Custom Checkbox Styling */
+        .custom-checkbox {
+            appearance: none;
+            -webkit-appearance: none;
+            width: 1.35rem;
+            height: 1.35rem;
+            border: 2px solid #94a3b8;
+            border-radius: 0.375rem;
+            background-color: #ffffff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.15s ease-in-out;
+            flex-shrink: 0;
+        }
+
+        .custom-checkbox:checked {
+            background-color: #1e3a8a;
+            border-color: #1e3a8a;
+        }
+
+        .custom-checkbox:checked::after {
+            content: '';
+            width: 0.38rem;
+            height: 0.72rem;
+            border: solid #ffffff;
+            border-width: 0 2.5px 2.5px 0;
+            transform: rotate(45deg) translate(-1px, -1px);
+        }
+
+        .custom-checkbox.correct-box:checked {
+            background-color: #15803d;
+            border-color: #15803d;
+        }
+
+        .custom-checkbox.wrong-box:checked {
+            background-color: #b91c1c;
+            border-color: #b91c1c;
+        }
+
+        /* Formatted Question Text for Match Lists & Statements */
+        .question-pre {
+            white-space: pre-line;
+            line-height: 1.65;
+        }
+
+        /* Smooth Drawer Transition */
+        .drawer-backdrop {
+            transition: opacity 0.25s ease;
+        }
+        .drawer-panel {
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Custom Scrollbar for Drawer */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-transparent" oncontextmenu="return false;" ondragstart="return false;" onselectstart="return false;">
+
+    <!-- Protection Warning Toast -->
+    <div id="protectionToast" class="fixed top-4 right-4 z-50 hidden bg-slate-900 text-white text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg border border-slate-700 flex items-center gap-2 transition-opacity duration-300">
+        <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+        </svg>
+        <span>Content protection active: Copying and inspecting text is disabled.</span>
+    </div>
+
+    <!-- Top Academic Header -->
+    <header class="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white shadow-md border-b border-blue-800/60">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-6 text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-900/70 border border-blue-700/60 text-amber-300 text-xs font-semibold tracking-wider uppercase mb-2">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"></path>
+                </svg>
+                Civil Services Examination Portal
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+                ALFA IAS ACADEMY
+            </h1>
+            <p class="mt-1 text-sm sm:text-base font-medium text-blue-200">
+                Multiple Choice Questions Self-Evaluation Test
+            </p>
+            <div class="mt-3 inline-block bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm px-4 py-1.5 rounded-lg shadow-sm tracking-wide">
+                General Knowledge [Code-25ALFAGK001E QUIZ]
+            </div>
+        </div>
+    </header>
+
+    <!-- Sticky Control & Progress Toolbar -->
+    <div class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- Question Counter & Progress -->
+            <div class="flex items-center gap-3 sm:gap-5">
+                <div class="flex items-center gap-2">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Question</span>
+                    <span id="questionIndicator" class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-900 font-bold text-sm border border-blue-200">
+                        1 / 100
+                    </span>
+                </div>
+
+                <!-- Live Score Pill -->
+                <div class="hidden sm:flex items-center gap-3 text-xs font-semibold">
+                    <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">
+                        Correct: <span id="correctCount">0</span>
+                    </span>
+                    <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-700 border border-rose-200">
+                        Wrong: <span id="wrongCount">0</span>
+                    </span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 border border-slate-200">
+                        Attempted: <span id="attemptedCount">0</span>/100
+                    </span>
+                </div>
+            </div>
+
+            <!-- Action Buttons: Scorecard & Quick Jump -->
+            <div class="flex items-center gap-2">
+                <button id="openScorecardBtn" type="button" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-300 transition flex items-center gap-1.5 cursor-pointer">
+                    <svg class="w-4 h-4 text-blue-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                    </svg>
+                    <span>Scorecard</span>
+                </button>
+
+                <button id="openQuickJumpBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white bg-blue-900 hover:bg-blue-800 shadow-sm transition flex items-center gap-1.5 cursor-pointer">
+                    <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path>
+                    </svg>
+                    <span>Quick Jump</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Thin Progress Bar -->
+        <div class="w-full bg-slate-200 h-1">
+            <div id="progressBar" class="bg-blue-800 h-1 transition-all duration-300" style="width: 1%;"></div>
+        </div>
+    </div>
+
+    <!-- Main Question Card Container -->
+    <main class="flex-grow max-w-4xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 flex flex-col justify-center">
+        <div class="bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden flex flex-col">
+            
+            <!-- Question Header Meta -->
+            <div class="bg-slate-50 px-5 sm:px-8 py-3.5 border-b border-slate-200 flex items-center justify-between">
+                <span id="questionBadge" class="text-xs sm:text-sm font-bold text-blue-900 uppercase tracking-wide">
+                    Question No. 1
+                </span>
+                <span id="sectionTag" class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-700">
+                    General Knowledge
+                </span>
+            </div>
+
+            <!-- Question Body -->
+            <div class="p-5 sm:p-8 flex-grow">
+                <!-- Question Text -->
+                <div id="questionText" class="question-pre text-base sm:text-lg font-semibold text-slate-900 mb-6">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Four Options with Checkboxes -->
+                <div id="optionsContainer" class="space-y-3">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Hidden Correct Answer Box (Revealed once an option is clicked) -->
+                <div id="answerRevealBox" class="hidden mt-6 p-4 sm:p-5 rounded-xl border transition-all duration-200">
+                    <div class="flex items-start gap-3">
+                        <div id="answerStatusIcon" class="mt-0.5 shrink-0"></div>
+                        <div class="flex-grow">
+                            <p id="answerFeedbackTitle" class="text-sm sm:text-base font-bold"></p>
+                            <p id="correctAnswerDetail" class="mt-1 text-sm sm:text-base font-semibold text-slate-800"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Navigation Footer: Previous (Bottom Left) & Next (Bottom Right) -->
+            <div class="bg-slate-50 px-5 sm:px-8 py-4 border-t border-slate-200 flex items-center justify-between gap-4">
+                <button id="prevBtn" type="button" class="px-5 py-2.5 rounded-xl font-semibold text-sm sm:text-base bg-white text-slate-800 border border-slate-300 hover:bg-slate-100 disabled:opacity-40 disabled:pointer-events-none shadow-sm transition flex items-center gap-2 cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                    <span>Previous</span>
+                </button>
+
+                <span class="text-xs text-slate-400 hidden sm:inline font-medium">
+                    Select an option checkbox to reveal the answer
+                </span>
+
+                <button id="nextBtn" type="button" class="px-6 py-2.5 rounded-xl font-semibold text-sm sm:text-base bg-blue-900 text-white hover:bg-blue-800 disabled:opacity-40 disabled:pointer-events-none shadow-sm transition flex items-center gap-2 cursor-pointer">
+                    <span>Next</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500">
+        <div class="max-w-5xl mx-auto px-4">
+            &copy; ALFA IAS ACADEMY &bull; General Knowledge [Code-25ALFAGK001E QUIZ] &bull; Self-Evaluation Portal
+        </div>
+    </footer>
+
+    <!-- Quick Jump Modal Drawer -->
+    <div id="quickJumpDrawer" class="fixed inset-0 z-50 hidden" aria-modal="true" role="dialog">
+        <!-- Backdrop -->
+        <div id="drawerBackdrop" class="drawer-backdrop fixed inset-0 bg-slate-900/60 backdrop-blur-xs opacity-0"></div>
+        
+        <!-- Slide-Over Panel -->
+        <div id="drawerPanel" class="drawer-panel fixed inset-y-0 right-0 max-w-md w-full bg-white shadow-2xl border-l border-slate-200 flex flex-col translate-x-full">
+            <!-- Drawer Header -->
+            <div class="px-5 py-4 bg-slate-900 text-white flex items-center justify-between">
+                <div>
+                    <h2 class="text-base sm:text-lg font-bold">Quick Jump Navigation</h2>
+                    <p class="text-xs text-slate-300">Tap any question number (1–100) to jump instantly</p>
+                </div>
+                <button id="closeQuickJumpBtn" type="button" class="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition cursor-pointer" aria-label="Close Quick Jump">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Legend -->
+            <div class="px-5 py-3 bg-slate-50 border-b border-slate-200 grid grid-cols-2 gap-2 text-xs font-medium text-slate-700">
+                <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded bg-blue-900 ring-2 ring-amber-400 inline-block"></span>
+                    <span>Current Question</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded bg-emerald-600 inline-block"></span>
+                    <span>Correct Answer</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded bg-rose-600 inline-block"></span>
+                    <span>Incorrect Answer</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded bg-white border border-slate-300 inline-block"></span>
+                    <span>Not Attempted</span>
+                </div>
+            </div>
+
+            <!-- 1-100 Grid -->
+            <div class="p-5 overflow-y-auto flex-grow">
+                <div id="quickJumpGrid" class="grid grid-cols-5 sm:grid-cols-6 gap-2">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- Drawer Footer -->
+            <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-200 flex items-center justify-between text-xs text-slate-600">
+                <span id="drawerSummaryText">Attempted: 0 of 100</span>
+                <button id="closeDrawerFooterBtn" type="button" class="px-4 py-1.5 rounded-lg bg-slate-800 text-white font-semibold hover:bg-slate-700 transition cursor-pointer">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scorecard Summary Modal -->
+    <div id="scorecardModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+        <div id="scorecardBackdrop" class="fixed inset-0 bg-slate-900/65 backdrop-blur-xs"></div>
+        <div class="relative bg-white rounded-2xl max-w-md w-full shadow-2xl border border-slate-200 overflow-hidden z-10">
+            <div class="bg-gradient-to-r from-slate-900 to-blue-950 px-6 py-4 text-white flex items-center justify-between">
+                <div>
+                    <h3 class="text-lg font-bold">Self-Evaluation Scorecard</h3>
+                    <p class="text-xs text-blue-200">ALFA IAS ACADEMY &bull; Code-25ALFAGK001E</p>
+                </div>
+                <button id="closeScorecardBtn" type="button" class="p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 cursor-pointer">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="p-6 space-y-4">
+                <div class="grid grid-cols-2 gap-3 text-center">
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="text-xs font-semibold text-slate-500 uppercase">Total Questions</div>
+                        <div class="text-2xl font-extrabold text-slate-900 mt-1">100</div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-200">
+                        <div class="text-xs font-semibold text-blue-700 uppercase">Attempted</div>
+                        <div id="modalAttempted" class="text-2xl font-extrabold text-blue-900 mt-1">0</div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200">
+                        <div class="text-xs font-semibold text-emerald-700 uppercase">Correct</div>
+                        <div id="modalCorrect" class="text-2xl font-extrabold text-emerald-700 mt-1">0</div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-rose-50 border border-rose-200">
+                        <div class="text-xs font-semibold text-rose-700 uppercase">Incorrect</div>
+                        <div id="modalWrong" class="text-2xl font-extrabold text-rose-700 mt-1">0</div>
+                    </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-between">
+                    <span class="text-sm font-bold text-amber-900">Accuracy Rate</span>
+                    <span id="modalAccuracy" class="text-lg font-extrabold text-amber-900">0%</span>
+                </div>
+
+                <div class="flex items-center justify-between gap-3 pt-2">
+                    <button id="resetQuizBtn" type="button" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-rose-700 bg-rose-50 hover:bg-rose-100 border border-rose-200 transition cursor-pointer">
+                        Reset All Answers
+                    </button>
+                    <button id="closeScorecardFooterBtn" type="button" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-blue-900 hover:bg-blue-800 transition cursor-pointer">
+                        Continue Test
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * Complete 100-Question Dataset for ALFA IAS ACADEMY
+         * General Knowledge [Code-25ALFAGK001E QUIZ]
+         */
+        const quizQuestions = [
+            {
+                id: 1,
+                category: "Indian History",
+                question: "1. Who was the founder of Seva Sadan in Bombay ?",
+                options: {
+                    A: "Baharamji Malabari",
+                    B: "Shiva Narrain Agnihotri",
+                    C: "R. G. Bhandarkar",
+                    D: "B. K. Jayakar"
+                },
+                answer: "A"
+            },
+            {
+                id: 2,
+                category: "Indian History",
+                question: "2. Whom did Sir Charles Napier replace as British Resident of Sindh ?",
+                options: {
+                    A: "Alexander Burnier",
+                    B: "James Outram",
+                    C: "Sir John Karne",
+                    D: "Sir Eyre Coote"
+                },
+                answer: "B"
+            },
+            {
+                id: 3,
+                category: "Indian History",
+                question: "3. When was the East India Company brought under the parliamentary control ?",
+                options: {
+                    A: "1773",
+                    B: "1784",
+                    C: "1793",
+                    D: "None of the above"
+                },
+                answer: "A"
+            },
+            {
+                id: 4,
+                category: "Indian History",
+                question: "4. Which one of the following Acts created ‘Board of control’ ?",
+                options: {
+                    A: "Regulating Act, 1773",
+                    B: "Pitt’s India Act, 1784",
+                    C: "Act of 1813",
+                    D: "Act of 1833"
+                },
+                answer: "B"
+            },
+            {
+                id: 5,
+                category: "Indian History",
+                question: "5. Which one of the following historians has written about the nature of the movement of 1857 that “It was neither first nor national nor a war of independence.” ?",
+                options: {
+                    A: "T. R. Holmes",
+                    B: "R. C. Majumdar",
+                    C: "S. B. Chaudhuri",
+                    D: "G. B. Mallison"
+                },
+                answer: "B"
+            },
+            {
+                id: 6,
+                category: "Indian History",
+                question: "6. Which one of the following pairs is not correctly matched ?",
+                options: {
+                    A: "Jhansi — Laxmi Bai",
+                    B: "Gwalior — Tatya Tope",
+                    C: "Kanpur — Nana Saheb",
+                    D: "Allahabad — Kunwar Singh"
+                },
+                answer: "D"
+            },
+            {
+                id: 7,
+                category: "Indian History",
+                question: "7. The official historian of the movement of 1857 was—",
+                options: {
+                    A: "S. N. Sen",
+                    B: "R. C. Majumdar",
+                    C: "Tarachand",
+                    D: "V. D. Savarkar"
+                },
+                answer: "A"
+            },
+            {
+                id: 8,
+                category: "Indian History",
+                question: "8. Who is the founder of Deccan Association that was founded in 1852 ?",
+                options: {
+                    A: "Raja Radhakant Dev",
+                    B: "Gopal Hari Deshmukh",
+                    C: "C. Y. Mudaliar",
+                    D: "Jamshedji Jijabhai"
+                },
+                answer: "D"
+            },
+            {
+                id: 9,
+                category: "Indian History",
+                question: "9. Who had chaired the Indian Education commission in 1882 ?",
+                options: {
+                    A: "Macaulay",
+                    B: "Sadler",
+                    C: "W. W. Hunter",
+                    D: "None of the above"
+                },
+                answer: "C"
+            },
+            {
+                id: 10,
+                category: "Indian History",
+                question: "10. Find out the incorrect pair.",
+                options: {
+                    A: "Santhals - Jharkhand",
+                    B: "Kol tribes - Jharkhand and WB",
+                    C: "Chuar tribes -- West Bengal",
+                    D: "Pahariyas tribes -- Rajastan"
+                },
+                answer: "B"
+            },
+            {
+                id: 11,
+                category: "Indian History",
+                question: "11. Match List-I with List-II and select the correct answer by using codes given below—\nList-I\n(a) Laxmi Bai\n(b) Tatya Tope\n(c) Nana Saheb\n(d) Bahadur Shah\n\nList-II\n1. Deported to Rangoon\n2. Fled to Nepal\n3. Captured and executed\n4. Killed in battle\n\nCodes : — (a) (b) (c) (d)",
+                options: {
+                    A: "4 3 2 1",
+                    B: "2 4 3 1",
+                    C: "1 2 3 4",
+                    D: "4 2 3 1"
+                },
+                answer: "A"
+            },
+            {
+                id: 12,
+                category: "Indian History",
+                question: "12. Which of the following pairs are correctly matched ?\n1. Brahmo Samaj – Swami Brahmanand\n2. Dev Samaj – Swami Satyanand Agnihotri\n3. Arya Samaj – Swami Dayanand\n4. Ram Krishna Mission – Swami Ramkrishna Paramhansa\n\nChoose the correct answer from the codes given below—",
+                options: {
+                    A: "1 and 2",
+                    B: "2 and 3",
+                    C: "3 and 4",
+                    D: "1 and 4"
+                },
+                answer: "B"
+            },
+            {
+                id: 13,
+                category: "Indian History",
+                question: "13. Which one of the following journals had conducted a bitter campaign against the abolition of the practice of Sati ?",
+                options: {
+                    A: "Sambad Kaumadi",
+                    B: "Bangadoot",
+                    C: "Samachar Darpan",
+                    D: "Samachar Chandrika"
+                },
+                answer: "A"
+            },
+            {
+                id: 14,
+                category: "Indian History",
+                question: "14. In which of the following places ‘Jatiya Sarkar’ a parallel government was formed during the Quit India Movement ?",
+                options: {
+                    A: "Satara",
+                    B: "Tamaluk",
+                    C: "Ballia",
+                    D: "None of the above"
+                },
+                answer: "B"
+            },
+            {
+                id: 15,
+                category: "Indian History",
+                question: "15. Who among the following was elected as president of Indian National Congress after the resignation of Subhas Chandra Bose ?",
+                options: {
+                    A: "Dr. Rajendra Prasad",
+                    B: "Pattabhi Sitaramayya",
+                    C: "Sarojini Naidu",
+                    D: "Maulana Abul Kalam Azad"
+                },
+                answer: "A"
+            },
+            {
+                id: 16,
+                category: "Indian History",
+                question: "16. The party which observed ‘Black day’ on 3 July, 1947 against partition of India was—",
+                options: {
+                    A: "Indian National Congress",
+                    B: "Forward Bloc",
+                    C: "Hindu Mahasabha",
+                    D: "Communist Party of India"
+                },
+                answer: "C"
+            },
+            {
+                id: 17,
+                category: "Indian History",
+                question: "17. Who was the author of ‘Pather Dabi’ a novel which glorified the path of violent revolution and which was banned by the British Government ?",
+                options: {
+                    A: "Premchand",
+                    B: "Sharatchandra Chatterji",
+                    C: "Bankimchandra Chatterji",
+                    D: "Ajai Ghosh"
+                },
+                answer: "B"
+            },
+            {
+                id: 18,
+                category: "Indian History",
+                question: "18. The newspaper ‘Man in India’ was edited by—",
+                options: {
+                    A: "Surjit Chadra Sinha",
+                    B: "Ashok Kumar Sarkar",
+                    C: "Ram Gopal Maheshwari",
+                    D: "Shiv Prasad Gupta"
+                },
+                answer: "A"
+            },
+            {
+                id: 19,
+                category: "Indian History",
+                question: "19. Who edited “Sahid Bhagat Singh : Dastavejo Ke Aine Mein” ?",
+                options: {
+                    A: "Irfan Habib",
+                    B: "Malavinder Jit Singh",
+                    C: "Chaman Lal",
+                    D: "Amalesh Tripathi"
+                },
+                answer: "C"
+            },
+            {
+                id: 20,
+                category: "Indian History",
+                question: "20. Which of the following writers was not associated with ‘economic nationalism’ ?",
+                options: {
+                    A: "R. C. Dutt",
+                    B: "G. V. Joshi",
+                    C: "Dadabhai Naoroji",
+                    D: "Annie Besant"
+                },
+                answer: "D"
+            },
+            {
+                id: 21,
+                category: "General Science",
+                question: "21. The branch that deals with the plants studies in the geological past is called—",
+                options: {
+                    A: "Pteridology",
+                    B: "Palaeobotany",
+                    C: "Neurology",
+                    D: "Archaeology"
+                },
+                answer: "B"
+            },
+            {
+                id: 22,
+                category: "General Science",
+                question: "22. Birbal Sahni Institute of Palaeobotany is situated at—",
+                options: {
+                    A: "Allahabad",
+                    B: "Delhi",
+                    C: "Mumbai",
+                    D: "Lucknow"
+                },
+                answer: "D"
+            },
+            {
+                id: 23,
+                category: "General Science",
+                question: "23. In plants, largest egg is found in—",
+                options: {
+                    A: "Cycas",
+                    B: "Sequoia",
+                    C: "Pinus",
+                    D: "Selaginella"
+                },
+                answer: "A"
+            },
+            {
+                id: 24,
+                category: "General Science",
+                question: "24. Which one of the following is an example of symbiosis ?",
+                options: {
+                    A: "Utricularia",
+                    B: "Agaricus",
+                    C: "Lichen",
+                    D: "Mango"
+                },
+                answer: "C"
+            },
+            {
+                id: 25,
+                category: "General Science",
+                question: "25. Which of the following pteridophytes is known as ‘Horse-tail’ ?",
+                options: {
+                    A: "Rhynia",
+                    B: "Selaginella",
+                    C: "Equisetum",
+                    D: "None of these"
+                },
+                answer: "C"
+            },
+            {
+                id: 26,
+                category: "General Science",
+                question: "26. Marsilea is a—",
+                options: {
+                    A: "Homosporic pteridophyte",
+                    B: "Heterosporic pteridophyte",
+                    C: "Non-sporic pteridophyte",
+                    D: "Seeded pteridophyte"
+                },
+                answer: "B"
+            },
+            {
+                id: 27,
+                category: "General Science",
+                question: "27. A plant bearing two types of spores is termed as—",
+                options: {
+                    A: "Heterospory",
+                    B: "Seed habit",
+                    C: "Homospory",
+                    D: "All of these"
+                },
+                answer: "A"
+            },
+            {
+                id: 28,
+                category: "General Science",
+                question: "28. In Pinus present only—",
+                options: {
+                    A: "Male cone",
+                    B: "Female cone",
+                    C: "Male and female cones",
+                    D: "All of these"
+                },
+                answer: "D"
+            },
+            {
+                id: 29,
+                category: "General Science",
+                question: "29. Number of cotyledons found in the embryo of Cycas is—",
+                options: {
+                    A: "4",
+                    B: "2",
+                    C: "3",
+                    D: "1"
+                },
+                answer: "B"
+            },
+            {
+                id: 30,
+                category: "General Science",
+                question: "30. Bryophytes are—",
+                options: {
+                    A: "Aquatic",
+                    B: "Terrestrial",
+                    C: "Amphibious",
+                    D: "None of these"
+                },
+                answer: "C"
+            },
+            {
+                id: 31,
+                category: "General Science",
+                question: "31. Sporophyte is dependent on gametophyte in—",
+                options: {
+                    A: "Algae",
+                    B: "Pteridophyta",
+                    C: "Fungi",
+                    D: "Bryophyta"
+                },
+                answer: "D"
+            },
+            {
+                id: 32,
+                category: "General Science",
+                question: "32. In gametophytic phase of Bryophyta the last cell is—",
+                options: {
+                    A: "Gamete",
+                    B: "Spore",
+                    C: "Elater",
+                    D: "Zygote"
+                },
+                answer: "A"
+            },
+            {
+                id: 33,
+                category: "General Science",
+                question: "33. In Funaria, the calyptra is formed by—",
+                options: {
+                    A: "Antheridium",
+                    B: "Columella",
+                    C: "Capsule",
+                    D: "Archegonium"
+                },
+                answer: "D"
+            },
+            {
+                id: 34,
+                category: "General Science",
+                question: "34. A bryophyte differes from pteridophyte in—",
+                options: {
+                    A: "Archegonia",
+                    B: "Lack of vascular tissue",
+                    C: "Independent gametophyte",
+                    D: "None of these"
+                },
+                answer: "B"
+            },
+            {
+                id: 35,
+                category: "General Science",
+                question: "35. Acid rain is mainly a mixture of—",
+                options: {
+                    A: "Sulphuric acid and nitric acid",
+                    B: "Hexane and methane",
+                    C: "Acetic acid and bromine",
+                    D: "Ascorbic acid and citric acid"
+                },
+                answer: "A"
+            },
+            {
+                id: 36,
+                category: "General Science",
+                question: "36. Ribosomes are sites for—",
+                options: {
+                    A: "Protein synthesis",
+                    B: "Photosynthesis",
+                    C: "Fat synthesis",
+                    D: "Respiration"
+                },
+                answer: "A"
+            },
+            {
+                id: 37,
+                category: "General Science",
+                question: "37. Pyramid of energy is—",
+                options: {
+                    A: "Alwayss inverted",
+                    B: "Always upright",
+                    C: "Sometimes inverted and sometimes upright",
+                    D: "None of these"
+                },
+                answer: "B"
+            },
+            {
+                id: 38,
+                category: "General Science",
+                question: "38. ATP is—",
+                options: {
+                    A: "An enzyme which brings about oxidation",
+                    B: "A hormone",
+                    C: "A molecule with high energy phosphate bond",
+                    D: "A protein"
+                },
+                answer: "C"
+            },
+            {
+                id: 39,
+                category: "General Science",
+                question: "39. Which one of the following is not a feature of prokaryotic cell ?",
+                options: {
+                    A: "Absence of nuclear membrane and the nucleus",
+                    B: "Absence of cell organelles",
+                    C: "Absence of genetic material",
+                    D: "Absence of histone protein in the chromosome"
+                },
+                answer: "C"
+            },
+            {
+                id: 40,
+                category: "General Science",
+                question: "40. Which one of the following is highly dangerous radioactive pollutant ?",
+                options: {
+                    A: "Phosphorus-32",
+                    B: "Sulphur-35",
+                    C: "Strontium-90",
+                    D: "Calcium-40"
+                },
+                answer: "C"
+            },
+            {
+                id: 41,
+                category: "Quantitative Aptitude",
+                question: "41. One pipe can fill a tank three times as fast as another pipe. If together the two pipes can fill the tank in 36 minutes, then the slower pipe alone will be able to fill the tank in",
+                options: {
+                    A: "81 minutes",
+                    B: "108 minutes",
+                    C: "144 minutes",
+                    D: "192 minutes"
+                },
+                answer: "C"
+            },
+            {
+                id: 42,
+                category: "Quantitative Aptitude",
+                question: "42. A person crosses 600 meter long street in 5 minutes. What is his speed in km per hour ?",
+                options: {
+                    A: "3.6",
+                    B: "7.2",
+                    C: "8.4",
+                    D: "10"
+                },
+                answer: "B"
+            },
+            {
+                id: 43,
+                category: "Quantitative Aptitude",
+                question: "43. An express train travelled at an average speed of 100 km/hr stopping for three minutes after every 75 km. How long did it take to reach its destination 600 km from the starting point ?",
+                options: {
+                    A: "6 hours 21 minutes",
+                    B: "6 hours 24 minutes",
+                    C: "6 hours 27 minutes",
+                    D: "6 hours 30 minutes"
+                },
+                answer: "A"
+            },
+            {
+                id: 44,
+                category: "Quantitative Aptitude",
+                question: "44. A train 240 meters long passed a pole in 24 seconds. How long will it take to pass a platform 650 m long ?",
+                options: {
+                    A: "65 sec",
+                    B: "89 sec",
+                    C: "100 sec",
+                    D: "150 sec"
+                },
+                answer: "B"
+            },
+            {
+                id: 45,
+                category: "Quantitative Aptitude",
+                question: "45. A man takes twice as long to row a distance against the stream as to row the same distance in favour of the stream. The ratio of the speed of the boat (in still water) and the stream is :",
+                options: {
+                    A: "2 : 1",
+                    B: "3 : 1",
+                    C: "3 : 2",
+                    D: "4 : 3"
+                },
+                answer: "B"
+            },
+            {
+                id: 46,
+                category: "Quantitative Aptitude",
+                question: "46. A boat covers a certain distance downstream in 1 hour, while it comes back in 1 ½ hours. If the speed of the stream be 3 kmph, what is the speed of the boat in still water ?",
+                options: {
+                    A: "12 kmph",
+                    B: "13 kmph",
+                    C: "14 kmph",
+                    D: "15 kmph"
+                },
+                answer: "D"
+            },
+            {
+                id: 47,
+                category: "Quantitative Aptitude",
+                question: "47. In what ratio must water be mixed with milk costing Rs.12 per litre to obtain a mixture worth of Rs.8 per litre ?",
+                options: {
+                    A: "1 : 2",
+                    B: "2 : 1",
+                    C: "2 : 3",
+                    D: "3 : 2"
+                },
+                answer: "A"
+            },
+            {
+                id: 48,
+                category: "Quantitative Aptitude",
+                question: "48. A merchant has 1000 kg of sugar, part of which he sells at 8% profit and the rest at 18% profit. He gains 14% on the whole. The quantity sold at 18% profit is :",
+                options: {
+                    A: "400 kg",
+                    B: "560 kg",
+                    C: "600 kg",
+                    D: "640 kg"
+                },
+                answer: "C"
+            },
+            {
+                id: 49,
+                category: "Quantitative Aptitude",
+                question: "49. A sum fetched a total simple interest of Rs.4016.25 at the rate of 9 % per annum in 5 years. What is the sum ?",
+                options: {
+                    A: "Rs.4462.50",
+                    B: "Rs.8032.50",
+                    C: "Rs.8900.00",
+                    D: "Rs.8925.00"
+                },
+                answer: "D"
+            },
+            {
+                id: 50,
+                category: "Quantitative Aptitude",
+                question: "50. A sum of money at simple interest amounts to Rs.815 in 3 years and to Rs.854 in 4 years. The sum is :",
+                options: {
+                    A: "Rs.650",
+                    B: "Rs.690",
+                    C: "Rs.698",
+                    D: "Rs.700"
+                },
+                answer: "C"
+            },
+            {
+                id: 51,
+                category: "Indian Polity",
+                question: "51. Which article of the Indian Constitution deals with the election of the President?",
+                options: {
+                    A: "Article 52",
+                    B: "Article 54",
+                    C: "Article 56",
+                    D: "Article 58"
+                },
+                answer: "B"
+            },
+            {
+                id: 52,
+                category: "Indian Polity",
+                question: "52. The concept of 'Fundamental Duties' was added to the Constitution by which amendment?",
+                options: {
+                    A: "42nd Amendment",
+                    B: "44th Amendment",
+                    C: "61st Amendment",
+                    D: "73rd Amendment"
+                },
+                answer: "A"
+            },
+            {
+                id: 53,
+                category: "Indian Polity",
+                question: "53. Who is the head of the State Government in India?",
+                options: {
+                    A: "Prime Minister",
+                    B: "Governor",
+                    C: "President",
+                    D: "Chief Minister"
+                },
+                answer: "B"
+            },
+            {
+                id: 54,
+                category: "Indian Polity",
+                question: "54. Which of the following is not a part of the Directive Principles of State Policy?",
+                options: {
+                    A: "Right to work",
+                    B: "Right to education",
+                    C: "Right to property",
+                    D: "Right to health"
+                },
+                answer: "C"
+            },
+            {
+                id: 55,
+                category: "Indian Polity",
+                question: "55. The Rajya Sabha is composed of how many members?",
+                options: {
+                    A: "245",
+                    B: "250",
+                    C: "300",
+                    D: "330"
+                },
+                answer: "A"
+            },
+            {
+                id: 56,
+                category: "Indian Polity",
+                question: "56. What is the minimum age to contest for the Lok Sabha elections?",
+                options: {
+                    A: "21 years",
+                    B: "25 years",
+                    C: "30 years",
+                    D: "35 years"
+                },
+                answer: "B"
+            },
+            {
+                id: 57,
+                category: "Indian Polity",
+                question: "57. Which Constitutional Article empowers the Parliament to make laws for the states?",
+                options: {
+                    A: "Article 245",
+                    B: "Article 246",
+                    C: "Article 247",
+                    D: "Article 248"
+                },
+                answer: "A"
+            },
+            {
+                id: 58,
+                category: "Indian Polity",
+                question: "58. The term 'Political Party' is defined in which section of the Representation of the People Act, 1951?",
+                options: {
+                    A: "Section 2",
+                    B: "Section 3",
+                    C: "Section 4",
+                    D: "Section 5"
+                },
+                answer: "A"
+            },
+            {
+                id: 59,
+                category: "Indian Polity",
+                question: "59. Which of the following is not a part of the basic structure of the Constitution?",
+                options: {
+                    A: "Rule of Law",
+                    B: "Fundamental Rights",
+                    C: "Sovereignty",
+                    D: "Right to Vote"
+                },
+                answer: "D"
+            },
+            {
+                id: 60,
+                category: "Indian Polity",
+                question: "60. Who among the following has the authority to dissolve the Lok Sabha?",
+                options: {
+                    A: "President",
+                    B: "Prime Minister",
+                    C: "Speaker of Lok Sabha",
+                    D: "Chief Justice"
+                },
+                answer: "A"
+            },
+            {
+                id: 61,
+                category: "General Studies",
+                question: "61. Which is the correct sequence of the various sectors in GDP of India in the descending order ?",
+                options: {
+                    A: "Primary Sector, Secondary Sector, Tertiary Sector",
+                    B: "Primary Sector, Tertiary Sector, Secondary Sector",
+                    C: "Secondary Sector, Tertiary Sector, Primary Sector",
+                    D: "Tertiary Sector, Secondary Sector, Primary Sector"
+                },
+                answer: "D"
+            },
+            {
+                id: 62,
+                category: "General Studies",
+                question: "62. A and B can do a piece of work in 10 days, B and C in 15 days, C and A in 18 days. In how many days will B alone can do that piece of work ?",
+                options: {
+                    A: "30 days",
+                    B: "20 days",
+                    C: "12 days",
+                    D: "18 days"
+                },
+                answer: "D"
+            },
+            {
+                id: 63,
+                category: "General Studies",
+                question: "63. In a certain code LABOUR is written as KBAPTS. How is CANDID written in that code ?",
+                options: {
+                    A: "DBOEJE",
+                    B: "BBMCHC",
+                    C: "DZOCJC",
+                    D: "BBMEHE"
+                },
+                answer: "D"
+            },
+            {
+                id: 64,
+                category: "General Studies",
+                question: "64. Match the following :\nCurrencies\na) Dinar\nb) Von\nc) Peso\nd) Rouble\n\nCountries\n1) Korea\n2) Iraq\n3) Russia\n4) Philippines\n\nCodes: a b c d",
+                options: {
+                    A: "1 2 3 4",
+                    B: "2 1 4 3",
+                    C: "1 4 3 2",
+                    D: "1 3 4 2"
+                },
+                answer: "B"
+            },
+            {
+                id: 65,
+                category: "General Studies",
+                question: "65. Match List I with List II :\nList I River\na) Hwang Ho\nb) Niger\nc) Volga\nd) Mackenzie\n\nList II Empties into\n1) Beaufort Sea\n2) Yellow Sea\n3) Gulf of Guinea\n4) Caspean Sea\n\nCodes: a b c d",
+                options: {
+                    A: "2 1 3 4",
+                    B: "2 3 4 1",
+                    C: "1 3 2 4",
+                    D: "4 2 1 3"
+                },
+                answer: "B"
+            },
+            {
+                id: 66,
+                category: "General Studies",
+                question: "66. Match List I with List II :\nList I\na) Monolithic Rathas\nb) Kailasanatha Temple\nc) Virattaneswara Temple\nd) Parasurameswara Temple\n\nList II\n1) Tiruttani\n2) Gudimallam\n3) Kanchepuram\n4) Mamallapuram\n\nCodes: a b c d",
+                options: {
+                    A: "4 3 1 2",
+                    B: "3 4 1 2",
+                    C: "1 3 2 4",
+                    D: "4 2 1 3"
+                },
+                answer: "A"
+            },
+            {
+                id: 67,
+                category: "General Studies",
+                question: "67. Consider the following statements :\nAssertion (A) : Delhi has not been accorded the status of a full state.\nReason (R) : Being capital of India, it occupies a special status.",
+                options: {
+                    A: "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+                    B: "Both (A) and (R) are correct and (R) is not the correct explanation of (A)",
+                    C: "(A) is correct and (R) is not correct",
+                    D: "(R) is correct and (A) is not correct"
+                },
+                answer: "A"
+            },
+            {
+                id: 68,
+                category: "General Studies",
+                question: "68. The aim of Rajiv Awas Yojana is to make India",
+                options: {
+                    A: "canal free",
+                    B: "slum free",
+                    C: "mosquito free",
+                    D: "None of the above."
+                },
+                answer: "B"
+            },
+            {
+                id: 69,
+                category: "General Studies",
+                question: "69. 5% income of X is equal to 15% income of Y and 10% income of Y is equal to 20% income of Z. If income of Z is Rs.3,000/-, then the total income of X, Y and Z in Rupees is ___",
+                options: {
+                    A: "Rs.28,000",
+                    B: "Rs.12,000",
+                    C: "Rs.27,000",
+                    D: "Rs.16,000."
+                },
+                answer: "C"
+            },
+            {
+                id: 70,
+                category: "General Studies",
+                question: "70. Who is the author of the book “The Phantoms in the Brain” ?",
+                options: {
+                    A: "Ruskin Bond",
+                    B: "Vikram Seth",
+                    C: "V.S. Subramanian Ramachandran",
+                    D: "Anita Desai"
+                },
+                answer: "C"
+            },
+            {
+                id: 71,
+                category: "General Studies",
+                question: "71. The chronological order of the following Chief Justices of India is ;\n1) Yogesh Kumar Sabarwal\n2) Sarosh Homi Kapadiya\n3) K.G.Balakrishnan\n4) Altamas Kabir",
+                options: {
+                    A: "1, 2, 3, 4",
+                    B: "1, 3, 2, 4",
+                    C: "1, 2, 4, 3",
+                    D: "2, 4, 3, 1"
+                },
+                answer: "B"
+            },
+            {
+                id: 72,
+                category: "General Studies",
+                question: "72. Who is the Chairman of the 14th Finance Commission of India ?",
+                options: {
+                    A: "Montek Singh Ahluwalia",
+                    B: "C. Rangarajan",
+                    C: "Y.V.Reddy",
+                    D: "Vijay Kelkar"
+                },
+                answer: "C"
+            },
+            {
+                id: 73,
+                category: "General Studies",
+                question: "73. Which one of the following is the key recommendation of the Justice Verma Committee report on 3rd February 2013 ?",
+                options: {
+                    A: "Gender sensitisation through education",
+                    B: "End to human trafficking",
+                    C: "Review security laws in conflict zones",
+                    D: "Recommendation of death penalty in the rarest-of-rare cases."
+                },
+                answer: "D"
+            },
+            {
+                id: 74,
+                category: "General Studies",
+                question: "74. Match List I with List II related to type of respiration in insects :\nList I\na) Holopneustic\nb) Metapneustic\nc) Propneustic\nd) Branchipneustic\ne) Amphineustic\n\nList II\n1) Spiracles are replaced by gills\n2) Only the prothoracic gills are open\n3) All the spiracles are open\n4) Prothorcic and posterior abdominal spiracles are open\n5) Only last pair of spiracles are open\n\nCodes: a b c d e",
+                options: {
+                    A: "2 1 4 3 5",
+                    B: "3 5 2 1 4",
+                    C: "5 1 2 4 3",
+                    D: "4 2 5 3 1"
+                },
+                answer: "B"
+            },
+            {
+                id: 75,
+                category: "General Studies",
+                question: "75. The best source of Vitamin D is",
+                options: {
+                    A: "Margarine",
+                    B: "Rice",
+                    C: "Wheat",
+                    D: "Sugarcane"
+                },
+                answer: "A"
+            },
+            {
+                id: 76,
+                category: "General Studies",
+                question: "76. Which among the following pairs is correctly matched ?",
+                options: {
+                    A: "Ranjith Singh – Battle of Plassey",
+                    B: "Tipu Sultan – Treaty of Amritsar",
+                    C: "Hector Mundro – Battle of Buxar",
+                    D: "Watson – Treaty of Sriranga Patnam"
+                },
+                answer: "C"
+            },
+            {
+                id: 77,
+                category: "General Studies",
+                question: "77. Match List I with List II :\nList I\na) Atmiya Sabha\nb) Prarthana Sabha\nc) Arya Samaj\nd) Deccan Educational Society\n\nList II\n1) M.G.Ranade\n2) Raja Ram Mohan Rai\n3) Dayanand Saraswathi\n4) Atmaram Pandurang\n\nCodes: a b c d",
+                options: {
+                    A: "2 4 3 1",
+                    B: "1 3 2 4",
+                    C: "4 3 2 1",
+                    D: "3 2 1 4"
+                },
+                answer: "A"
+            },
+            {
+                id: 78,
+                category: "General Studies",
+                question: "78. Which committee recommended 27% reservation of Backward Communities ?",
+                options: {
+                    A: "Sarkaria Commission",
+                    B: "Mandal Commission",
+                    C: "Kalelkar Commission",
+                    D: "Shah Commission"
+                },
+                answer: "B"
+            },
+            {
+                id: 79,
+                category: "General Studies",
+                question: "79. Which Schedule of the Indian Constitution specifies the powers, authority and responsibility of Panchayats ?",
+                options: {
+                    A: "Seventh Schedule",
+                    B: "Ninth Schedule",
+                    C: "Eleventh Schedule",
+                    D: "Twelfth Schedule"
+                },
+                answer: "C"
+            },
+            {
+                id: 80,
+                category: "General Studies",
+                question: "80. Till which Five Year Plan, empowerment strategy had been growth linked ?",
+                options: {
+                    A: "Fifth Five Year Plan",
+                    B: "Sixth Five Year Plan",
+                    C: "Seventh Five Year Plan",
+                    D: "Eighth Five Year Plan"
+                },
+                answer: "A"
+            },
+            {
+                id: 81,
+                category: "Indian Geography",
+                question: "81. Which state in India has the highest population density?",
+                options: {
+                    A: "Uttar Pradesh",
+                    B: "Bihar",
+                    C: "Maharashtra",
+                    D: "West Bengal"
+                },
+                answer: "B"
+            },
+            {
+                id: 82,
+                category: "Indian Geography",
+                question: "82. What is the capital city of India?",
+                options: {
+                    A: "Mumbai",
+                    B: "New Delhi",
+                    C: "Kolkata",
+                    D: "Bengaluru"
+                },
+                answer: "B"
+            },
+            {
+                id: 83,
+                category: "Indian Geography",
+                question: "83. Which Indian state is known as the \"Land of Five Rivers\"?",
+                options: {
+                    A: "Punjab",
+                    B: "Haryana",
+                    C: "Gujarat",
+                    D: "Rajasthan"
+                },
+                answer: "A"
+            },
+            {
+                id: 84,
+                category: "Indian Geography",
+                question: "84. Which language has the highest number of speakers in India?",
+                options: {
+                    A: "Hindi",
+                    B: "Bengali",
+                    C: "Telugu",
+                    D: "Marathi"
+                },
+                answer: "A"
+            },
+            {
+                id: 85,
+                category: "Indian Geography",
+                question: "85. Which region of India is known for its tribal population?",
+                options: {
+                    A: "Northern Plains",
+                    B: "Western Desert",
+                    C: "Central India",
+                    D: "Northeast India"
+                },
+                answer: "D"
+            },
+            {
+                id: 86,
+                category: "Indian Geography",
+                question: "86. What is the primary occupation of the majority of Indians?",
+                options: {
+                    A: "Industry",
+                    B: "Agriculture",
+                    C: "Services",
+                    D: "Mining"
+                },
+                answer: "B"
+            },
+            {
+                id: 87,
+                category: "Indian Geography",
+                question: "87. Which Indian city is known as the \"Silicon Valley of India\"?",
+                options: {
+                    A: "Hyderabad",
+                    B: "Pune",
+                    C: "Bengaluru",
+                    D: "Chennai"
+                },
+                answer: "C"
+            },
+            {
+                id: 88,
+                category: "Indian Geography",
+                question: "88. What is the official currency of India?",
+                options: {
+                    A: "Rupee",
+                    B: "Dollar",
+                    C: "Euro",
+                    D: "Yen"
+                },
+                answer: "A"
+            },
+            {
+                id: 89,
+                category: "Indian Geography",
+                question: "89. Which state is the largest in India by area?",
+                options: {
+                    A: "Maharashtra",
+                    B: "Madhya Pradesh",
+                    C: "Rajasthan",
+                    D: "Uttar Pradesh"
+                },
+                answer: "C"
+            },
+            {
+                id: 90,
+                category: "Indian Geography",
+                question: "90. Which city is famous for the film industry known as Bollywood?",
+                options: {
+                    A: "Chennai",
+                    B: "Mumbai",
+                    C: "Kolkata",
+                    D: "Hyderabad"
+                },
+                answer: "B"
+            },
+            {
+                id: 91,
+                category: "Current Affairs",
+                question: "91. The Paris Agreement on Climate Change is an international legally binding treaty adopted in the year 2015 at the United Nations Conference on Climate Change (COP21) held in Paris, France. The treaty came into force in the year ___",
+                options: {
+                    A: "2015",
+                    B: "2016",
+                    C: "2019",
+                    D: "2021"
+                },
+                answer: "B"
+            },
+            {
+                id: 92,
+                category: "Current Affairs",
+                question: "92. Which among the following pairs not correct ?\nI. CER – Certified Emission Reductions\nII. ERU – Emission Reduction Units\nIII. ITMO – Internationally Transferred Mitigation Outcome",
+                options: {
+                    A: "I and II are correct",
+                    B: "II and III are correct",
+                    C: "I and III are correct",
+                    D: "All are correct."
+                },
+                answer: "D"
+            },
+            {
+                id: 93,
+                category: "Current Affairs",
+                question: "93. Consider the following statements regarding Nobel Prize Winners for the 2024.\nI. Nihon Hidankyo, a Japanese orgainsation working for the survivors of Hiroshima and Nagasaki atom bomb attack, won 2024 Nobel Peace Prize.\nII. Han Kang, a South Korean Writer won 2024 Nobel Literature Prize.\nIII. Daron Acemoglu, Simon Johnson and James A. Robinson won 2024 Nobel Economics Prize.\nIV. John J.Hopfield and Geoffrey E.Hinton won 2024 Nobel Prize for Chemistry.\n\nWhich of the above statements are correct ?",
+                options: {
+                    A: "I, II, III are correct",
+                    B: "I, II, IV are correct",
+                    C: "II, III, IV are correct",
+                    D: "I, III, IV are correct"
+                },
+                answer: "A"
+            },
+            {
+                id: 94,
+                category: "Current Affairs",
+                question: "94. Which of the following statements relating to 26th United Nations Climate Change Conference held in Glasgow, Scotland, United Kingdom in 2021 is/are correct ?\nI. Brazil, home to 60% of the Amazon rainforest, promised to halt and reverse deforestation by 2030.\nII. Leaders of more than 100 countries with around 85% of the world's forests, including Canada, Russia, agreed to end deforestation by 2030.\nIII. Article 6 of the Paris Agreement describes rules for an international carbon market (such as for trees in the deforestation agreement).\nIV. Australia, China, Russia, India and Iran signed the deal for reduction of emission of methane by 30% before 2030.\nV. India, the third-largest emitter of carbon dioxide, set the latest target date planning to be net-zero by 2070 whereas China, the largest emitter of carbon dioxide set it for 2060.",
+                options: {
+                    A: "I, II, III, V are correct",
+                    B: "II, III, IV, V are correct",
+                    C: "I, III, IV, V are correct",
+                    D: "All are correct"
+                },
+                answer: "A"
+            },
+            {
+                id: 95,
+                category: "Current Affairs",
+                question: "95. On January 1, 2025, the Union Ministry of Defence declared the year 2025 as",
+                options: {
+                    A: "Year of Peace",
+                    B: "Year of Reforms",
+                    C: "Year of Wars",
+                    D: "Year of Rejoice"
+                },
+                answer: "B"
+            },
+            {
+                id: 96,
+                category: "Current Affairs",
+                question: "96. Consider the following statements about the Prime Minister Dhan Dhaanya Krishi Yojana is/are correct ?\nI. It is a new initiative aimed at supporting farmers in 100 regions facing challenges in agriculture.\nII. These areas have low crop yields, and farmers often struggle to access financial assistance.\nIII. The scheme, in collaboration with the state government, aims to cover 100 districts in the country, and around 1.7 crore farmers will benefit from it.\nIV. The scheme aims to generate opportunities in rural areas to encourage migration of farmers.",
+                options: {
+                    A: "I, II, III are correct",
+                    B: "II, III, IV are correct",
+                    C: "I, III, IV are correct",
+                    D: "All are correct"
+                },
+                answer: "A"
+            },
+            {
+                id: 97,
+                category: "Current Affairs",
+                question: "97. The National Manufacturing Mission is the central government mission focussing on __",
+                options: {
+                    A: "Increased manufacture of food grains",
+                    B: "Intensive agriculture cropping",
+                    C: "furthering of Make In India project for Small, Medium and Large Industries engaged in toys production.",
+                    D: "Increase in the manufacture of electronic goods."
+                },
+                answer: "C"
+            },
+            {
+                id: 98,
+                category: "Current Affairs",
+                question: "98. 2025 Australian Open Tennis Tournament Men’s Singles title winner",
+                options: {
+                    A: "Alexander Zverev",
+                    B: "Novak Jokovic",
+                    C: "Jannik Sinner",
+                    D: "Rafael Nadal"
+                },
+                answer: "C"
+            },
+            {
+                id: 99,
+                category: "Current Affairs",
+                question: "99. Who is the winner of 2024 Nobel Peace Prize ?",
+                options: {
+                    A: "Geoffery Hinton",
+                    B: "Michael Talagrand",
+                    C: "James A Robinson",
+                    D: "Nihon Hidankyo"
+                },
+                answer: "D"
+            },
+            {
+                id: 100,
+                category: "Current Affairs",
+                question: "100. Who is the winner of 2024 M.S.Swaminathan Award ?",
+                options: {
+                    A: "Dr.Podupalli Maruthi Prasanna",
+                    B: "John J. Hopefield",
+                    C: "Andrew G.Barto",
+                    D: "Cary Fowler"
+                },
+                answer: "A"
+            }
+        ];
+
+        // Application State
+        let currentIndex = 0;
+        const userAnswers = {}; // Map of questionIndex -> selectedOption ('A' | 'B' | 'C' | 'D')
+
+        // DOM Elements
+        const questionIndicator = document.getElementById('questionIndicator');
+        const questionBadge = document.getElementById('questionBadge');
+        const sectionTag = document.getElementById('sectionTag');
+        const questionText = document.getElementById('questionText');
+        const optionsContainer = document.getElementById('optionsContainer');
+        const answerRevealBox = document.getElementById('answerRevealBox');
+        const answerStatusIcon = document.getElementById('answerStatusIcon');
+        const answerFeedbackTitle = document.getElementById('answerFeedbackTitle');
+        const correctAnswerDetail = document.getElementById('correctAnswerDetail');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const progressBar = document.getElementById('progressBar');
+
+        // Counters
+        const correctCountEl = document.getElementById('correctCount');
+        const wrongCountEl = document.getElementById('wrongCount');
+        const attemptedCountEl = document.getElementById('attemptedCount');
+
+        // Quick Jump Drawer Elements
+        const quickJumpDrawer = document.getElementById('quickJumpDrawer');
+        const drawerBackdrop = document.getElementById('drawerBackdrop');
+        const drawerPanel = document.getElementById('drawerPanel');
+        const quickJumpGrid = document.getElementById('quickJumpGrid');
+        const drawerSummaryText = document.getElementById('drawerSummaryText');
+        const openQuickJumpBtn = document.getElementById('openQuickJumpBtn');
+        const closeQuickJumpBtn = document.getElementById('closeQuickJumpBtn');
+        const closeDrawerFooterBtn = document.getElementById('closeDrawerFooterBtn');
+
+        // Scorecard Modal Elements
+        const scorecardModal = document.getElementById('scorecardModal');
+        const scorecardBackdrop = document.getElementById('scorecardBackdrop');
+        const openScorecardBtn = document.getElementById('openScorecardBtn');
+        const closeScorecardBtn = document.getElementById('closeScorecardBtn');
+        const closeScorecardFooterBtn = document.getElementById('closeScorecardFooterBtn');
+        const resetQuizBtn = document.getElementById('resetQuizBtn');
+        const modalAttempted = document.getElementById('modalAttempted');
+        const modalCorrect = document.getElementById('modalCorrect');
+        const modalWrong = document.getElementById('modalWrong');
+        const modalAccuracy = document.getElementById('modalAccuracy');
+
+        /**
+         * Anti-Copy & Security Protection
+         */
+        let toastTimeout = null;
+        function showProtectionWarning() {
+            const toast = document.getElementById('protectionToast');
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 2500);
+        }
+
+        document.addEventListener('copy', (e) => {
+            e.preventDefault();
+            showProtectionWarning();
+        });
+
+        document.addEventListener('cut', (e) => {
+            e.preventDefault();
+            showProtectionWarning();
+        });
+
+        document.addEventListener('paste', (e) => {
+            e.preventDefault();
+        });
+
+        document.addEventListener('contextmenu', (e) => {
+            e.preventDefault();
+            showProtectionWarning();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            const key = e.key.toLowerCase();
+            // Block Ctrl/Cmd + C, U, S, P, A, X
+            if ((e.ctrlKey || e.metaKey) && ['c', 'u', 's', 'p', 'a', 'x'].includes(key)) {
+                e.preventDefault();
+                showProtectionWarning();
+            }
+            // Block F12 and Ctrl+Shift+I / J / C
+            if (e.key === 'F12' || ((e.ctrlKey || e.metaKey) && e.shiftKey && ['i', 'j', 'c'].includes(key))) {
+                e.preventDefault();
+                showProtectionWarning();
+            }
+        });
+
+        /**
+         * Compute Live Statistics
+         */
+        function updateStats() {
+            let correct = 0;
+            let wrong = 0;
+            const attempted = Object.keys(userAnswers).length;
+
+            for (const [idxStr, selected] of Object.entries(userAnswers)) {
+                const idx = parseInt(idxStr, 10);
+                if (quizQuestions[idx].answer === selected) {
+                    correct++;
+                } else {
+                    wrong++;
+                }
+            }
+
+            correctCountEl.textContent = correct;
+            wrongCountEl.textContent = wrong;
+            attemptedCountEl.textContent = attempted;
+            drawerSummaryText.textContent = `Attempted: ${attempted} of ${quizQuestions.length}`;
+
+            modalAttempted.textContent = attempted;
+            modalCorrect.textContent = correct;
+            modalWrong.textContent = wrong;
+            const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+            modalAccuracy.textContent = `${accuracy}%`;
+        }
+
+        /**
+         * Render Current Question & Options
+         */
+        function renderQuestion() {
+            const q = quizQuestions[currentIndex];
+            const selectedOption = userAnswers[currentIndex] || null;
+            const isAnswered = selectedOption !== null;
+
+            // Update Headers & Progress
+            questionIndicator.textContent = `${currentIndex + 1} / ${quizQuestions.length}`;
+            questionBadge.textContent = `Question No. ${q.id}`;
+            sectionTag.textContent = q.category;
+            progressBar.style.width = `${((currentIndex + 1) / quizQuestions.length) * 100}%`;
+
+            // Set Question Text
+            questionText.textContent = q.question;
+
+            // Render Options with Checkboxes
+            optionsContainer.innerHTML = '';
+            const optionKeys = ['A', 'B', 'C', 'D'];
+
+            optionKeys.forEach((key) => {
+                const optionValue = q.options[key];
+                const isSelected = selectedOption === key;
+                const isCorrectOption = q.answer === key;
+
+                // Determine row styling based on selection state
+                let rowClasses = "flex items-center gap-3.5 p-3.5 sm:p-4 rounded-xl border-2 transition-all cursor-pointer ";
+                let checkboxClasses = "custom-checkbox ";
+
+                if (!isAnswered) {
+                    rowClasses += "border-slate-200 bg-white hover:border-blue-400 hover:bg-blue-50/40";
+                } else {
+                    if (isCorrectOption) {
+                        rowClasses += "border-emerald-500 bg-emerald-50/80";
+                        if (isSelected) checkboxClasses += "correct-box ";
+                    } else if (isSelected && !isCorrectOption) {
+                        rowClasses += "border-rose-500 bg-rose-50/80";
+                        checkboxClasses += "wrong-box ";
+                    } else {
+                        rowClasses += "border-slate-200 bg-slate-50/60 opacity-75";
+                    }
+                }
+
+                const labelEl = document.createElement('label');
+                labelEl.className = rowClasses;
+                labelEl.setAttribute('for', `opt_${q.id}_${key}`);
+
+                const checkboxEl = document.createElement('input');
+                checkboxEl.type = 'checkbox';
+                checkboxEl.id = `opt_${q.id}_${key}`;
+                checkboxEl.className = checkboxClasses;
+                checkboxEl.checked = isSelected;
+
+                // Handle Checkbox Click / Option Selection
+                checkboxEl.addEventListener('change', () => {
+                    handleOptionSelect(key);
+                });
+
+                const badgeEl = document.createElement('span');
+                badgeEl.className = `w-7 h-7 rounded-lg flex items-center justify-center text-xs sm:text-sm font-bold shrink-0 ${
+                    isAnswered && isCorrectOption
+                        ? 'bg-emerald-600 text-white'
+                        : isAnswered && isSelected && !isCorrectOption
+                        ? 'bg-rose-600 text-white'
+                        : 'bg-slate-100 text-slate-700 border border-slate-300'
+                }`;
+                badgeEl.textContent = key;
+
+                const textEl = document.createElement('span');
+                textEl.className = "text-sm sm:text-base font-medium text-slate-800 flex-grow";
+                textEl.textContent = optionValue;
+
+                labelEl.appendChild(checkboxEl);
+                labelEl.appendChild(badgeEl);
+                labelEl.appendChild(textEl);
+                optionsContainer.appendChild(labelEl);
+            });
+
+            // Reveal Hidden Answer Box if Answered
+            if (isAnswered) {
+                const isUserCorrect = selectedOption === q.answer;
+                answerRevealBox.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-300', 'bg-rose-50', 'border-rose-300');
+
+                if (isUserCorrect) {
+                    answerRevealBox.classList.add('bg-emerald-50', 'border-emerald-300');
+                    answerStatusIcon.innerHTML = `
+                        <div class="w-7 h-7 rounded-full bg-emerald-600 text-white flex items-center justify-center">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                        </div>`;
+                    answerFeedbackTitle.className = "text-sm sm:text-base font-bold text-emerald-800";
+                    answerFeedbackTitle.textContent = `Correct! You selected (${selectedOption}).`;
+                } else {
+                    answerRevealBox.classList.add('bg-rose-50', 'border-rose-300');
+                    answerStatusIcon.innerHTML = `
+                        <div class="w-7 h-7 rounded-full bg-rose-600 text-white flex items-center justify-center">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </div>`;
+                    answerFeedbackTitle.className = "text-sm sm:text-base font-bold text-rose-800";
+                    answerFeedbackTitle.textContent = `Incorrect! You selected (${selectedOption}).`;
+                }
+
+                correctAnswerDetail.textContent = `Correct Answer : (${q.answer}) ${q.options[q.answer]}`;
+            } else {
+                answerRevealBox.classList.add('hidden');
+            }
+
+            // Update Bottom Navigation Buttons
+            prevBtn.disabled = currentIndex === 0;
+            nextBtn.disabled = currentIndex === quizQuestions.length - 1;
+        }
+
+        /**
+         * Handle Selecting an Option Checkbox
+         */
+        function handleOptionSelect(optionKey) {
+            userAnswers[currentIndex] = optionKey;
+            updateStats();
+            renderQuestion();
+            renderQuickJumpGrid();
+        }
+
+        /**
+         * Build & Update Quick Jump 1-100 Grid
+         */
+        function renderQuickJumpGrid() {
+            quickJumpGrid.innerHTML = '';
+
+            quizQuestions.forEach((q, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = q.id;
+
+                const isCurrent = idx === currentIndex;
+                const userPick = userAnswers[idx];
+
+                let classes = "h-10 rounded-lg font-bold text-xs sm:text-sm transition flex items-center justify-center cursor-pointer ";
+
+                if (userPick) {
+                    if (userPick === q.answer) {
+                        classes += "bg-emerald-600 text-white hover:bg-emerald-700 ";
+                    } else {
+                        classes += "bg-rose-600 text-white hover:bg-rose-700 ";
+                    }
+                } else {
+                    classes += "bg-white text-slate-700 border border-slate-300 hover:bg-blue-50 hover:border-blue-400 ";
+                }
+
+                if (isCurrent) {
+                    classes += "ring-2 ring-offset-1 ring-amber-400 ";
+                    if (!userPick) {
+                        classes = "h-10 rounded-lg font-bold text-xs sm:text-sm transition flex items-center justify-center cursor-pointer bg-blue-900 text-white ring-2 ring-offset-1 ring-amber-400";
+                    }
+                }
+
+                btn.className = classes;
+                btn.addEventListener('click', () => {
+                    currentIndex = idx;
+                    renderQuestion();
+                    renderQuickJumpGrid();
+                    closeQuickJump();
+                });
+
+                quickJumpGrid.appendChild(btn);
+            });
+        }
+
+        /**
+         * Quick Jump Drawer Controls
+         */
+        function openQuickJump() {
+            renderQuickJumpGrid();
+            quickJumpDrawer.classList.remove('hidden');
+            requestAnimationFrame(() => {
+                drawerBackdrop.classList.remove('opacity-0');
+                drawerPanel.classList.remove('translate-x-full');
+            });
+        }
+
+        function closeQuickJump() {
+            drawerBackdrop.classList.add('opacity-0');
+            drawerPanel.classList.add('translate-x-full');
+            setTimeout(() => {
+                quickJumpDrawer.classList.add('hidden');
+            }, 260);
+        }
+
+        openQuickJumpBtn.addEventListener('click', openQuickJump);
+        closeQuickJumpBtn.addEventListener('click', closeQuickJump);
+        closeDrawerFooterBtn.addEventListener('click', closeQuickJump);
+        drawerBackdrop.addEventListener('click', closeQuickJump);
+
+        /**
+         * Scorecard Modal Controls
+         */
+        openScorecardBtn.addEventListener('click', () => {
+            updateStats();
+            scorecardModal.classList.remove('hidden');
+        });
+
+        function closeScorecard() {
+            scorecardModal.classList.add('hidden');
+        }
+
+        closeScorecardBtn.addEventListener('click', closeScorecard);
+        closeScorecardFooterBtn.addEventListener('click', closeScorecard);
+        scorecardBackdrop.addEventListener('click', closeScorecard);
+
+        resetQuizBtn.addEventListener('click', () => {
+            for (const key in userAnswers) {
+                delete userAnswers[key];
+            }
+            currentIndex = 0;
+            updateStats();
+            renderQuestion();
+            renderQuickJumpGrid();
+            closeScorecard();
+        });
+
+        /**
+         * Previous & Next Button Event Listeners
+         */
+        prevBtn.addEventListener('click', () => {
+            if (currentIndex > 0) {
+                currentIndex--;
+                renderQuestion();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        });
+
+        nextBtn.addEventListener('click', () => {
+            if (currentIndex < quizQuestions.length - 1) {
+                currentIndex++;
+                renderQuestion();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        });
+
+        // Initial Render on Page Load
+        window.addEventListener('DOMContentLoaded', () => {
+            updateStats();
+            renderQuestion();
+            renderQuickJumpGrid();
+        });
+    </script>
+</body>
+</html>
